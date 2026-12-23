@@ -1,21 +1,29 @@
 <div align="center">
 
 <!-- 🎄 Animated Winter Night Hero Banner (Falling Snow, Twinkling Garland, Cabin & Sleigh) -->
-<img src="./assets/christmas-banner.svg" width="100%" alt="Merry Christmas - Velon's Winter Workshop" />
+<img src="./assets/christmas-banner.svg" width="100%" alt="Merry Christmas - Velon's Profile" />
 
 <br/>
 
 <!-- ⌨️ Animated Holiday Typewriter -->
 <a href="https://github.com/velon-thu">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=2600&pause=900&color=FFD166&center=true&vCenter=true&width=820&lines=%F0%9F%8E%85+Merry+Christmas+%26+Happy+Hacking+from+Beijing!+%E2%9D%84%EF%B8%8F;%F0%9F%8E%93+Engineering+%40+Tsinghua+University+(THU);%F0%9F%9B%A0%EF%B8%8F+Taming+Industrial+Machinery+%26+Sensor+Signals+by+Day;%F0%9F%9A%80+Crafting+Full-Stack+Web+Apps%2C+Mini-Programs+%26+LaTeX+Tools+by+Night;%F0%9F%A4%96+Orchestrating+Claude+%26+Codex+into+Custom+AI+Skills;%F0%9F%8C%B8+Saving+a+Snowy+Tokyo+Skytree+Ending+for+Eri+%F0%9F%A6%86" alt="Holiday Typing Animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=2600&pause=900&color=FFD166&center=true&vCenter=true&width=840&lines=%F0%9F%8E%85+Merry+Christmas+%26+Happy+Holidays!+I'm+Velon+%E2%9D%84%EF%B8%8F;%F0%9F%8E%93+M.S.+in+Department+of+Automation+%40+Tsinghua+University;%F0%9F%A4%96+Manufacturing+AI+Agent+Engineer;%F0%9F%8F%B8+Love+Badminton%2C+Cycling+%26+Reading!+%F0%9F%9A%B4%F0%9F%93%96;%F0%9F%93%AC+Feel+Free+to+Reach+Out+via+WeChat%2C+WhatsApp+or+Email!" alt="Holiday Typing Animation" />
 </a>
 
-<!-- ✨ Festive Holiday Status Badges -->
+<!-- ✨ Festive Identity & Hobbies Badges -->
 <p align="center">
-  <img src="https://img.shields.io/badge/CAMPUS-TSINGHUA_UNIVERSITY-C41E3A?style=for-the-badge&logo=academia&logoColor=FFD166&labelColor=165B33" alt="Tsinghua University" />
-  <img src="https://img.shields.io/badge/HOLIDAY_MODE-CHRISTMAS_SPIRIT_100%25-FFD166?style=for-the-badge&labelColor=C41E3A" alt="Holiday Mode" />
-  <img src="https://img.shields.io/badge/LOCATION-BEIJING%2C_CHINA-06D6A0?style=for-the-badge&logo=googlemaps&logoColor=white&labelColor=0F172A" alt="Beijing" />
-  <img src="https://img.shields.io/github/followers/velon-thu?label=ELVES%20%26%20FRIENDS&style=for-the-badge&logo=github&color=38BDF8&labelColor=0F172A" alt="Followers" />
+  <img src="https://img.shields.io/badge/TSINGHUA_UNIVERSITY-M.S._IN_AUTOMATION-C41E3A?style=for-the-badge&logo=academia&logoColor=FFD166&labelColor=165B33" alt="Tsinghua University M.S. in Automation" />
+  <img src="https://img.shields.io/badge/ROLE-MANUFACTURING_AI_AGENT_ENGINEER-FFD166?style=for-the-badge&labelColor=C41E3A" alt="Manufacturing AI Agent Engineer" />
+  <img src="https://img.shields.io/badge/HOBBIES-BADMINTON_%C2%B7_CYCLING_%C2%B7_READING-06D6A0?style=for-the-badge&labelColor=0F172A" alt="Badminton Cycling Reading" />
+</p>
+
+<!-- 📬 Direct Contact Badges (WeChat / WhatsApp / Email) -->
+<p align="center">
+  <img src="https://img.shields.io/badge/WeChat-Tsinghua__SIGS__wwl-07C160?style=for-the-badge&logo=wechat&logoColor=white&labelColor=0F172A" alt="WeChat: Tsinghua_SIGS_wwl" />
+  <img src="https://img.shields.io/badge/WhatsApp-thusigs-25D366?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=0F172A" alt="WhatsApp: thusigs" />
+  <a href="mailto:hesatilatas@gmail.com">
+    <img src="https://img.shields.io/badge/Mail-hesatilatas%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0F172A" alt="Mail: hesatilatas@gmail.com" />
+  </a>
 </p>
 
 <!-- 💡 Animated Twinkling Christmas Fairy Lights Divider -->
@@ -23,23 +31,27 @@
 
 </div>
 
-<!-- 🎅 Two-Column Interactive Holiday Workshop + Animated North Pole Terminal -->
+<!-- 🎅 Two-Column About Me & Contact Card + Animated Terminal -->
 <table>
   <tr>
     <td width="50%" valign="middle">
-      <h3>🎅 Inside Velon's Winter Workshop</h3>
+      <h3>🎅 About Me &amp; Holiday Greeting</h3>
       <ul>
-        <li>🦌 <b>Hard-Hat Engineering by Day</b><br/>Building portable fault-diagnosis systems, sensor waveform parsers &amp; production analytics for heavy industrial machinery.</li>
+        <li>🎓 <b>Education</b><br/>Master's Student in the <b>Department of Automation, Tsinghua University</b>.</li>
         <br/>
-        <li>🎁 <b>Midnight Elf Toymaker</b><br/>Shipping full-stack gadgets whenever inspiration strikes — from online <b>LaTeX</b> studios to cloud-powered <b>WeChat Mini-Programs</b>.</li>
+        <li>🤖 <b>Profession</b><br/><b>Manufacturing AI Agent Engineer</b> — building intelligent AI Agents, automated diagnostic workflows, and industrial intelligence systems for modern manufacturing.</li>
         <br/>
-        <li>🪄 <b>AI Reindeer Squad</b><br/>Turning <i>Claude</i>, <i>GPT</i> &amp; <i>Codex</i> into sharp coding co-pilots, automated pipelines, and reusable <code>SKILL.md</code> spells.</li>
+        <li>🏸 <b>Life &amp; Passions</b><br/>Outside of engineering and AI, I love playing <b>badminton</b> 🏸, going on long <b>cycling</b> rides 🚴, and diving into <b>reading</b> 📖!</li>
         <br/>
-        <li>❄️ <b>Off-Duty Lore</b><br/>Long-time <i>Dragon Raja</i> reader — reality stays hardcore, so my code saves a warm winter world-tour ending for <b>Uesugi Eri</b> 🌸</li>
+        <li>📬 <b>Contact Me</b><br/>
+          💬 <b>WeChat:</b> <code>Tsinghua_SIGS_wwl</code><br/>
+          📱 <b>WhatsApp:</b> <code>thusigs</code><br/>
+          ✉️ <b>Mail:</b> <a href="mailto:hesatilatas@gmail.com"><code>hesatilatas@gmail.com</code></a>
+        </li>
       </ul>
     </td>
     <td width="50%" valign="middle" align="center">
-      <img src="./assets/christmas-terminal.svg" width="100%" alt="Velon North Pole Holiday Terminal" />
+      <img src="./assets/christmas-terminal.svg" width="100%" alt="Velon Tsinghua Automation Holiday Terminal" />
     </td>
   </tr>
 </table>
@@ -48,7 +60,7 @@
 
 <img src="./assets/christmas-lights.svg" width="100%" alt="Christmas Fairy Lights" />
 
-### 🎄 Santa's 3D Tech Sleigh & Arsenal
+### 🎄 Santa's 3D Tech Sleigh & AI Agent Arsenal
 
 <p align="center">
   <a href="https://skillicons.dev">
@@ -57,12 +69,12 @@
 </p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/Manufacturing_AI_Agents-165B33?style=for-the-badge&logo=serverless&logoColor=FFD166" alt="Manufacturing AI Agents" />
+  <img src="https://img.shields.io/badge/LLM_%26_Agent_Workflows-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="LLM Workflows" />
   <img src="https://img.shields.io/badge/LaTeX_Typesetting-008080?style=for-the-badge&logo=latex&logoColor=white" alt="LaTeX" />
   <img src="https://img.shields.io/badge/CodeMirror_6-D30707?style=for-the-badge&logo=codemirror&logoColor=white" alt="CodeMirror 6" />
   <img src="https://img.shields.io/badge/WeChat_Mini--Programs-07C160?style=for-the-badge&logo=wechat&logoColor=white" alt="WeChat Mini-Programs" />
   <img src="https://img.shields.io/badge/AWS_S3_Storage-FF9900?style=for-the-badge&logo=amazons3&logoColor=white" alt="AWS S3" />
-  <img src="https://img.shields.io/badge/Claude_%26_Codex_Skills-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="AI Skills" />
-  <img src="https://img.shields.io/badge/Industrial_Signal_AI-165B33?style=for-the-badge&logo=serverless&logoColor=FFD166" alt="Industrial Signal AI" />
 </p>
 
 <img src="./assets/christmas-lights.svg" width="100%" alt="Christmas Fairy Lights" />
@@ -97,17 +109,17 @@
 
 > 📚 **[velon-thu / lesson-management](https://github.com/velon-thu/lesson-management)**  
 > **Online LaTeX Handout Studio & Courseware Manager** — Full-stack web platform built with `Next.js 14`, `TypeScript`, `Prisma ORM`, `CodeMirror 6` (live LaTeX syntax & editing), and `S3` object storage.  
-> *🎄 Meanwhile, 10+ cozy experiments — industrial shearer diagnostic tablets, cloud-scheduled medication mini-programs, and automated math-handout LaTeX engines — are quietly brewing inside snow-covered Private repositories.*
+> *🎄 Meanwhile, 10+ manufacturing AI & full-stack R&D repositories are quietly brewing behind snow-covered Private doors.*
 
 <br/>
 
 <!-- 🎁 Interactive Click-to-Unwrap Christmas Gift Blind Box -->
 <details>
-  <summary align="center"><b>🎁 ✨ Click here to unwrap Velon's Secret Christmas Postcard &amp; Tokyo Skytree Easter Egg... ✨ 🎄</b></summary>
+  <summary align="center"><b>🎁 ✨ Click here to unwrap Velon's Secret Christmas Postcard &amp; Winter Easter Egg... ✨ 🎄</b></summary>
   <br/>
   <div align="center">
     <img src="./assets/snowglobe-easter-egg.svg" width="92%" alt="Secret Tokyo Skytree Snowglobe Postcard" />
-    <p><i>❄️ Wishing you zero bugs, warm cocoa, green CI pipelines, and a magical holiday season! 🎅🥂</i></p>
+    <p><i>❄️ Wishing you zero bugs, smooth rides, great books, and a magical holiday season! 🎅🥂</i></p>
   </div>
 </details>
 
