@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 46" width="100%" height="46">
+  <defs>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style>
+      .t1 { animation: blink 1.5s infinite alternate ease-in-out; }
+      .t2 { animation: blink 1.9s 0.5s infinite alternate ease-in-out; }
+      .t3 { animation: blink 2.2s 1.0s infinite alternate ease-in-out; }
+      @keyframes blink {
+        0% { opacity: 0.28; }
+        100% { opacity: 1; }
+      }
+    </style>
+  </defs>
+  <path d="M 10 10 Q 130 30 250 12 Q 375 30 500 12 Q 625 30 750 12 Q 875 30 990 10" fill="none" stroke="#1e3a2f" stroke-width="2.6" stroke-linecap="round"/>
+  <g filter="url(#glow)">
+    <circle cx="50" cy="18" r="5" fill="#ff3b5c" class="t1"/>
+    <circle cx="110" cy="24" r="5" fill="#ffd166" class="t2"/>
+    <circle cx="175" cy="23" r="5" fill="#06d6a0" class="t3"/>
+    <circle cx="240" cy="14" r="5" fill="#4cc9f0" class="t1"/>
+    <circle cx="305" cy="21" r="5" fill="#ff5d8f" class="t2"/>
+    <circle cx="370" cy="25" r="5" fill="#ffd166" class="t3"/>
+    <circle cx="435" cy="20" r="5" fill="#06d6a0" class="t1"/>
+    <circle cx="500" cy="14" r="5.5" fill="#ff3b5c" class="t2"/>
+    <circle cx="565" cy="20" r="5" fill="#4cc9f0" class="t3"/>
+    <circle cx="630" cy="25" r="5" fill="#ffd166" class="t1"/>
+    <circle cx="695" cy="21" r="5" fill="#06d6a0" class="t2"/>
+    <circle cx="760" cy="14" r="5" fill="#ff3b5c" class="t3"/>
+    <circle cx="825" cy="23" r="5" fill="#ffd166" class="t1"/>
+    <circle cx="890" cy="24" r="5" fill="#4cc9f0" class="t2"/>
+    <circle cx="950" cy="17" r="5" fill="#ff5d8f" class="t3"/>
+  </g>
+</svg>
