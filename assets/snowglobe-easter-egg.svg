@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 155" width="100%" height="155">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#141e30"/>
+      <stop offset="50%" stop-color="#1f2f46"/>
+      <stop offset="100%" stop-color="#2b1d38"/>
+    </linearGradient>
+    <style>
+      .quote { font: italic 600 15px 'Georgia', 'Segoe UI', serif; fill: #fff3d1; }
+      .note { font: 600 12.5px 'Segoe UI', -apple-system, Arial, sans-serif; fill: #ffb3c6; letter-spacing: 0.5px; }
+      .sub { font: 500 12px 'Segoe UI', -apple-system, Arial, sans-serif; fill: #a9d6e5; }
+      .glow { animation: pulse 2s infinite alternate ease-in-out; }
+      @keyframes pulse { 0% { opacity: 0.45; } 100% { opacity: 1; } }
+    </style>
+  </defs>
+  <rect x="2" y="2" width="856" height="151" rx="16" fill="url(#cardBg)" stroke="#ffb3c6" stroke-opacity="0.45" stroke-width="1.5"/>
+
+  <!-- Mini Tokyo Skytree Winter Silhouette (Left) -->
+  <g transform="translate(65, 16)">
+    <circle cx="30" cy="60" r="46" fill="#ffffff" fill-opacity="0.06" stroke="#a9d6e5" stroke-opacity="0.4" stroke-width="1.5"/>
+    <line x1="30" y1="16" x2="30" y2="104" stroke="#e2f1ff" stroke-width="2"/>
+    <polygon points="30,28 19,104 41,104" fill="none" stroke="#a9d6e5" stroke-width="1.5"/>
+    <rect x="21" y="54" width="18" height="5" rx="2" fill="#ffd166" class="glow"/>
+    <rect x="24" y="40" width="12" height="4" rx="1.5" fill="#ff4d6d" class="glow"/>
+    <circle cx="30" cy="16" r="3" fill="#ff4d6d" class="glow"/>
+    <path d="M 0 104 Q 30 98 60 104" stroke="#ffffff" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <!-- Little Yellow Rubber Duck -->
+    <circle cx="48" cy="98" r="4.5" fill="#ffd166"/>
+    <circle cx="51" cy="94" r="3" fill="#ffd166"/>
+    <polygon points="54,94 57,95 54,96" fill="#fb8500"/>
+  </g>
+
+  <!-- Quote & Holiday Blessing -->
+  <text x="155" y="44" class="note">🌸 SECRET WINTER POSTCARD · ERI&apos;S NOTEBOOK &amp; CHRISTMAS WISH ❄️</text>
+  <text x="155" y="78" class="quote">&quot;04.24 — Went to Tokyo Skytree with Sakura.</text>
+  <text x="155" y="102" class="quote">The warmest place in the world is right at the top of the Skytree.&quot;</text>
+  <text x="155" y="132" class="sub">🦆 May every little monster find their warm winter miracle. Merry Christmas &amp; Happy 2027! 🎄✨</text>
+
+  <!-- Falling Sakura & Snow Petals -->
+  <circle cx="780" cy="-5" r="2.5" fill="#ffb3c6"><animate attributeName="cy" values="-5;160" dur="5.5s" repeatCount="indefinite"/></circle>
+  <circle cx="815" cy="-5" r="2" fill="#ffffff"><animate attributeName="cy" values="-5;160" dur="4.5s" begin="-2s" repeatCount="indefinite"/></circle>
+  <circle cx="745" cy="-5" r="1.8" fill="#ffffff"><animate attributeName="cy" values="-5;160" dur="6.2s" begin="-3.5s" repeatCount="indefinite"/></circle>
+  <circle cx="835" cy="-5" r="2.3" fill="#ffb3c6"><animate attributeName="cy" values="-5;160" dur="5s" begin="-1.2s" repeatCount="indefinite"/></circle>
+</svg>
