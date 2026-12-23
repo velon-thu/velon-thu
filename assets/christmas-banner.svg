@@ -1,0 +1,248 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 320" width="100%" height="320">
+  <defs>
+    <linearGradient id="skyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#050d1a"/>
+      <stop offset="55%" stop-color="#0c2036"/>
+      <stop offset="100%" stop-color="#14384f"/>
+    </linearGradient>
+    <linearGradient id="auroraGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06d6a0" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#06d6a0" stop-opacity="0.22"/>
+      <stop offset="65%" stop-color="#ff4d6d" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#ffd166" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="goldText" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff8dc"/>
+      <stop offset="50%" stop-color="#ffd166"/>
+      <stop offset="100%" stop-color="#ffb703"/>
+    </linearGradient>
+    <linearGradient id="snowHill1" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#dceefb"/>
+      <stop offset="100%" stop-color="#b6d8f2"/>
+    </linearGradient>
+    <linearGradient id="snowHill2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f5faff"/>
+      <stop offset="100%" stop-color="#d7ecfb"/>
+    </linearGradient>
+    <radialGradient id="moonGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fffbe6" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#ffe599" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#ffe599" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style>
+      .title { font: 800 40px 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif; fill: url(#goldText); }
+      .subtitle { font: 600 16.5px 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif; fill: #e2f1ff; letter-spacing: 0.4px; }
+      .badge-text { font: 700 12px 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif; fill: #ffd166; letter-spacing: 1.6px; }
+      .tagline { font: 500 13.5px 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif; fill: #a9d6e5; }
+      .bulb-a { animation: pulseA 1.8s infinite alternate ease-in-out; }
+      .bulb-b { animation: pulseB 2.2s infinite alternate ease-in-out; }
+      .bulb-c { animation: pulseA 2.6s 0.7s infinite alternate ease-in-out; }
+      .aurora { animation: auroraWave 6s infinite alternate ease-in-out; }
+      .star-top { animation: starPulse 1.6s infinite alternate ease-in-out; transform-origin: 115px 128px; }
+      @keyframes pulseA {
+        0% { opacity: 0.35; }
+        100% { opacity: 1; }
+      }
+      @keyframes pulseB {
+        0% { opacity: 1; }
+        100% { opacity: 0.3; }
+      }
+      @keyframes auroraWave {
+        0% { opacity: 0.55; transform: translateY(0px); }
+        100% { opacity: 0.95; transform: translateY(-6px); }
+      }
+      @keyframes starPulse {
+        0% { transform: scale(0.92); opacity: 0.85; }
+        100% { transform: scale(1.12); opacity: 1; }
+      }
+    </style>
+  </defs>
+
+  <!-- Night Sky Background -->
+  <rect width="1000" height="320" rx="18" fill="url(#skyGrad)"/>
+
+  <!-- Northern Lights Aurora Ribbon -->
+  <path class="aurora" d="M 0 115 Q 240 55 500 105 T 1000 85 L 1000 175 Q 750 135 500 165 T 0 155 Z" fill="url(#auroraGrad)"/>
+
+  <!-- Twinkling Background Stars -->
+  <g fill="#ffffff">
+    <circle cx="70" cy="65" r="1.3" class="bulb-a"/>
+    <circle cx="195" cy="52" r="1.6" class="bulb-b"/>
+    <circle cx="290" cy="88" r="1.1" class="bulb-c"/>
+    <circle cx="725" cy="56" r="1.5" class="bulb-a"/>
+    <circle cx="810" cy="94" r="1.2" class="bulb-b"/>
+    <circle cx="940" cy="68" r="1.4" class="bulb-c"/>
+    <circle cx="640" cy="44" r="1.1" class="bulb-b"/>
+    <circle cx="360" cy="46" r="1.4" class="bulb-a"/>
+  </g>
+
+  <!-- Glowing Winter Moon -->
+  <circle cx="885" cy="78" r="46" fill="url(#moonGlow)"/>
+  <circle cx="885" cy="78" r="20" fill="#fffdf0"/>
+
+  <!-- Flying Santa Sleigh Silhouette Across Moonlit Sky -->
+  <g opacity="0.78" fill="#ffd166" filter="url(#softGlow)">
+    <g>
+      <path d="M -60 72 C -50 72 -45 64 -35 64 L -18 64 L -14 57 L -9 64 L -4 64 L -4 74 L -55 74 Z"/>
+      <line x1="-58" y1="77" x2="0" y2="77" stroke="#ffd166" stroke-width="2" stroke-linecap="round"/>
+      <circle cx="16" cy="66" r="3.5"/>
+      <circle cx="34" cy="63" r="3.5"/>
+      <circle cx="52" cy="61" r="3.2"/>
+      <circle cx="56" cy="60" r="1.8" fill="#ff3b5c"/>
+      <line x1="-4" y1="67" x2="52" y2="62" stroke="#ffd166" stroke-width="1"/>
+      <animateTransform attributeName="transform" type="translate" from="-80 12" to="1120 -18" dur="22s" repeatCount="indefinite"/>
+    </g>
+  </g>
+
+  <!-- Top Pine Garland & Twinkling Fairy Lights -->
+  <path d="M 0 12 Q 125 46 250 14 Q 375 46 500 14 Q 625 46 750 14 Q 875 46 1000 12" fill="none" stroke="#0f5132" stroke-width="7" stroke-linecap="round"/>
+  <path d="M 0 12 Q 125 46 250 14 Q 375 46 500 14 Q 625 46 750 14 Q 875 46 1000 12" fill="none" stroke="#198754" stroke-width="3" stroke-dasharray="6 6"/>
+
+  <g filter="url(#softGlow)">
+    <circle cx="45" cy="24" r="5" fill="#ff3b5c" class="bulb-a"/>
+    <circle cx="95" cy="33" r="5" fill="#ffd166" class="bulb-b"/>
+    <circle cx="145" cy="34" r="5" fill="#06d6a0" class="bulb-c"/>
+    <circle cx="198" cy="26" r="5" fill="#4cc9f0" class="bulb-a"/>
+    <circle cx="250" cy="15" r="5" fill="#ff3b5c" class="bulb-b"/>
+    <circle cx="302" cy="26" r="5" fill="#ffd166" class="bulb-c"/>
+    <circle cx="355" cy="34" r="5" fill="#06d6a0" class="bulb-a"/>
+    <circle cx="408" cy="33" r="5" fill="#ff5d8f" class="bulb-b"/>
+    <circle cx="456" cy="24" r="5" fill="#4cc9f0" class="bulb-c"/>
+    <circle cx="500" cy="15" r="5.5" fill="#ffd166" class="bulb-a"/>
+    <circle cx="546" cy="24" r="5" fill="#ff3b5c" class="bulb-b"/>
+    <circle cx="595" cy="33" r="5" fill="#06d6a0" class="bulb-c"/>
+    <circle cx="648" cy="34" r="5" fill="#ffd166" class="bulb-a"/>
+    <circle cx="700" cy="26" r="5" fill="#4cc9f0" class="bulb-b"/>
+    <circle cx="750" cy="15" r="5" fill="#ff5d8f" class="bulb-c"/>
+    <circle cx="802" cy="26" r="5" fill="#06d6a0" class="bulb-a"/>
+    <circle cx="855" cy="34" r="5" fill="#ffd166" class="bulb-b"/>
+    <circle cx="908" cy="33" r="5" fill="#ff3b5c" class="bulb-c"/>
+    <circle cx="958" cy="23" r="5" fill="#4cc9f0" class="bulb-a"/>
+  </g>
+
+  <!-- Snowy Background Hills -->
+  <path d="M 0 268 Q 180 235 370 265 T 760 260 T 1000 252 L 1000 320 L 0 320 Z" fill="url(#snowHill1)"/>
+  <path d="M 0 284 Q 240 258 500 282 T 1000 272 L 1000 320 L 0 320 Z" fill="url(#snowHill2)"/>
+
+  <!-- Left Decorated Christmas Tree & Gift Boxes -->
+  <g>
+    <!-- Tree Trunk -->
+    <rect x="106" y="252" width="18" height="24" rx="3" fill="#5c3a21"/>
+    <!-- Pine Tiers -->
+    <polygon points="115,192 58,256 172,256" fill="#0f5132"/>
+    <polygon points="115,162 68,220 162,220" fill="#146c43"/>
+    <polygon points="115,134 78,184 152,184" fill="#198754"/>
+    <!-- Snow Caps on Branches -->
+    <path d="M 80 184 Q 115 176 150 184" stroke="#f8fcff" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+    <path d="M 70 220 Q 115 210 160 220" stroke="#f8fcff" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+    <!-- Golden Tinsel Garland -->
+    <path d="M 90 168 Q 115 178 138 166" stroke="#ffd166" stroke-width="2" fill="none" stroke-dasharray="3 3"/>
+    <path d="M 78 206 Q 115 218 150 202" stroke="#ffd166" stroke-width="2" fill="none" stroke-dasharray="3 3"/>
+    <path d="M 68 244 Q 115 256 160 240" stroke="#ffd166" stroke-width="2" fill="none" stroke-dasharray="3 3"/>
+    <!-- Blinking Ornaments -->
+    <g filter="url(#softGlow)">
+      <circle cx="102" cy="164" r="3.8" fill="#ff3b5c" class="bulb-a"/>
+      <circle cx="128" cy="173" r="3.8" fill="#ffd166" class="bulb-b"/>
+      <circle cx="92" cy="202" r="4.2" fill="#4cc9f0" class="bulb-c"/>
+      <circle cx="118" cy="198" r="4" fill="#ff5d8f" class="bulb-a"/>
+      <circle cx="140" cy="209" r="4" fill="#ffd166" class="bulb-b"/>
+      <circle cx="82" cy="240" r="4.3" fill="#ffd166" class="bulb-c"/>
+      <circle cx="112" cy="236" r="4.3" fill="#ff3b5c" class="bulb-b"/>
+      <circle cx="144" cy="242" r="4.3" fill="#06d6a0" class="bulb-a"/>
+    </g>
+    <!-- Glowing Top Star -->
+    <polygon class="star-top" filter="url(#softGlow)" points="115,114 119,124 130,124 121,130 124,141 115,134 106,141 109,130 100,124 111,124" fill="#ffd166"/>
+
+    <!-- Wrapped Christmas Presents -->
+    <rect x="64" y="260" width="24" height="20" rx="2.5" fill="#d90429"/>
+    <rect x="74" y="260" width="4" height="20" fill="#ffd166"/>
+    <rect x="64" y="268" width="24" height="3.5" fill="#ffd166"/>
+
+    <rect x="136" y="263" width="22" height="17" rx="2.5" fill="#1d3557"/>
+    <rect x="145" y="263" width="3.5" height="17" fill="#4cc9f0"/>
+    <rect x="136" y="270" width="22" height="3" fill="#4cc9f0"/>
+
+    <rect x="94" y="266" width="19" height="15" rx="2" fill="#2a9d8f"/>
+    <rect x="102" y="266" width="3" height="15" fill="#ff4d6d"/>
+  </g>
+
+  <!-- Right Cozy Winter Cabin & Snowman -->
+  <g>
+    <!-- Chimney & Animated Smoke -->
+    <rect x="904" y="186" width="14" height="28" fill="#6f3b2a"/>
+    <g fill="#e6f2ff" opacity="0.6">
+      <circle cx="911" cy="178" r="4">
+        <animate attributeName="cy" values="180;145" dur="3.5s" repeatCount="indefinite"/>
+        <animate attributeName="r" values="3.5;9" dur="3.5s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.7;0" dur="3.5s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="914" cy="165" r="5">
+        <animate attributeName="cy" values="180;142" dur="3.5s" begin="1.7s" repeatCount="indefinite"/>
+        <animate attributeName="r" values="3.5;9.5" dur="3.5s" begin="1.7s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.7;0" dur="3.5s" begin="1.7s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+    <!-- Cabin Body & Snow Roof -->
+    <rect x="846" y="218" width="82" height="52" rx="3" fill="#5a3525"/>
+    <polygon points="836,222 887,184 938,222" fill="#3b2014"/>
+    <path d="M 836 222 L 887 184 L 938 222" stroke="#ffffff" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Warm Glowing Windows & Door -->
+    <rect x="857" y="232" width="18" height="18" rx="2" fill="#ffd166" filter="url(#softGlow)"/>
+    <line x1="866" y1="232" x2="866" y2="250" stroke="#5a3525" stroke-width="1.8"/>
+    <line x1="857" y1="241" x2="875" y2="241" stroke="#5a3525" stroke-width="1.8"/>
+    <rect x="900" y="232" width="18" height="18" rx="2" fill="#ffd166" filter="url(#softGlow)"/>
+    <line x1="909" y1="232" x2="909" y2="250" stroke="#5a3525" stroke-width="1.8"/>
+    <line x1="900" y1="241" x2="918" y2="241" stroke="#5a3525" stroke-width="1.8"/>
+    <rect x="881" y="242" width="13" height="28" rx="2" fill="#3b1d11"/>
+    <circle cx="887.5" cy="251" r="3.5" fill="#198754" stroke="#ff3b5c" stroke-width="1.2"/>
+
+    <!-- Cute Snowman -->
+    <circle cx="812" cy="268" r="12" fill="#ffffff"/>
+    <circle cx="812" cy="250" r="8.5" fill="#ffffff"/>
+    <rect x="804" y="236" width="16" height="3" rx="1" fill="#1d2d44"/>
+    <rect x="807" y="227" width="10" height="10" rx="1.5" fill="#1d2d44"/>
+    <path d="M 804 256 Q 812 259 820 256 L 822 265 L 818 265 L 817 258" fill="#e63946"/>
+    <polygon points="812,250 821,252 812,253" fill="#fb8500"/>
+    <circle cx="809.5" cy="248" r="1.1" fill="#0d1b2a"/>
+    <circle cx="814.5" cy="248" r="1.1" fill="#0d1b2a"/>
+  </g>
+
+  <!-- Center Hero Frosted Card & Typography -->
+  <rect x="235" y="64" width="530" height="182" rx="18" fill="#09192c" fill-opacity="0.62" stroke="#ffd166" stroke-opacity="0.38" stroke-width="1.4"/>
+
+  <rect x="330" y="80" width="340" height="26" rx="13" fill="#165b33" fill-opacity="0.75" stroke="#06d6a0" stroke-opacity="0.5" stroke-width="1"/>
+  <text x="500" y="97" text-anchor="middle" class="badge-text">🎄 WINTER WORKSHOP · HOLIDAY EDITION ❄️</text>
+
+  <text x="500" y="148" text-anchor="middle" class="title" filter="url(#softGlow)">Ho Ho Ho! I&apos;m Velon</text>
+  <text x="500" y="182" text-anchor="middle" class="subtitle">Engineering @ Tsinghua University · Industrial AI &amp; Full-Stack Maker</text>
+  <text x="500" y="214" text-anchor="middle" class="tagline">✨ Taming steel giants by day · Crafting magical AI &amp; Web toys by night ✨</text>
+
+  <!-- Multi-Layer Animated Falling Snowflakes -->
+  <g fill="#ffffff">
+    <circle cx="45" cy="-10" r="2.2" opacity="0.85"><animate attributeName="cy" values="-10;330" dur="7s" begin="0s" repeatCount="indefinite"/></circle>
+    <circle cx="120" cy="-10" r="1.8" opacity="0.7"><animate attributeName="cy" values="80;420" dur="9s" begin="-2s" repeatCount="indefinite"/></circle>
+    <circle cx="185" cy="-10" r="2.8" opacity="0.9"><animate attributeName="cy" values="-10;330" dur="6.5s" begin="-4s" repeatCount="indefinite"/></circle>
+    <circle cx="255" cy="-10" r="1.6" opacity="0.65"><animate attributeName="cy" values="-10;330" dur="10s" begin="-1.5s" repeatCount="indefinite"/></circle>
+    <circle cx="320" cy="-10" r="2.4" opacity="0.8"><animate attributeName="cy" values="-10;330" dur="7.8s" begin="-5s" repeatCount="indefinite"/></circle>
+    <circle cx="395" cy="-10" r="1.9" opacity="0.75"><animate attributeName="cy" values="-10;330" dur="8.6s" begin="-3.2s" repeatCount="indefinite"/></circle>
+    <circle cx="465" cy="-10" r="2.6" opacity="0.85"><animate attributeName="cy" values="-10;330" dur="6.9s" begin="-6s" repeatCount="indefinite"/></circle>
+    <circle cx="535" cy="-10" r="1.7" opacity="0.7"><animate attributeName="cy" values="-10;330" dur="9.4s" begin="-2.7s" repeatCount="indefinite"/></circle>
+    <circle cx="610" cy="-10" r="2.5" opacity="0.85"><animate attributeName="cy" values="-10;330" dur="7.2s" begin="-0.8s" repeatCount="indefinite"/></circle>
+    <circle cx="685" cy="-10" r="1.8" opacity="0.65"><animate attributeName="cy" values="-10;330" dur="8.9s" begin="-4.5s" repeatCount="indefinite"/></circle>
+    <circle cx="755" cy="-10" r="2.9" opacity="0.9"><animate attributeName="cy" values="-10;330" dur="6.3s" begin="-1.9s" repeatCount="indefinite"/></circle>
+    <circle cx="830" cy="-10" r="2.0" opacity="0.75"><animate attributeName="cy" values="-10;330" dur="8.1s" begin="-5.5s" repeatCount="indefinite"/></circle>
+    <circle cx="905" cy="-10" r="2.4" opacity="0.85"><animate attributeName="cy" values="-10;330" dur="7.4s" begin="-3.8s" repeatCount="indefinite"/></circle>
+    <circle cx="965" cy="-10" r="1.9" opacity="0.7"><animate attributeName="cy" values="-10;330" dur="9.1s" begin="-2.1s" repeatCount="indefinite"/></circle>
+    <circle cx="82" cy="-10" r="1.5" opacity="0.6"><animate attributeName="cy" values="-10;330" dur="11s" begin="-7s" repeatCount="indefinite"/></circle>
+    <circle cx="290" cy="-10" r="2.1" opacity="0.8"><animate attributeName="cy" values="-10;330" dur="7.6s" begin="-6.4s" repeatCount="indefinite"/></circle>
+    <circle cx="578" cy="-10" r="2.2" opacity="0.75"><animate attributeName="cy" values="-10;330" dur="8.3s" begin="-7.2s" repeatCount="indefinite"/></circle>
+    <circle cx="792" cy="-10" r="1.6" opacity="0.6"><animate attributeName="cy" values="-10;330" dur="10.5s" begin="-8s" repeatCount="indefinite"/></circle>
+  </g>
+</svg>
