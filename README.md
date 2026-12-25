@@ -73,7 +73,7 @@
         <img src="https://img.shields.io/badge/Agent%20Skill-Manual%20Router-7c3aed?style=flat-square" alt="Manual Router Skill" />
         <img src="https://img.shields.io/badge/OOXML-Clean%20Word%20(.docx)-2563eb?style=flat-square" alt="Clean Word" />
       </p>
-      <p><b>On-Demand Chinese De-AI Writing &amp; Clean Word (.docx) Router Skill</b> — Consolidates 7 scenario-specific writing &amp; de-AI modules (short prose, corpus-grounded paper polishing, anti-defensive academic writing, AIGC rate reduction, logical/spoken self-media, fiction, and pure-black <code>仿宋_GB2312</code> + <code>Times New Roman</code> OOXML Word export) behind a strict manual-only <code>SKILL.md</code> entrypoint (<code>disable-model-invocation: true</code>) to prevent rule collisions and token bloat across Antigravity, Claude Code, and Codex.</p>
+      <p><b>On-Demand Chinese De-AI Writing &amp; Clean Word (.docx) Router Skill</b> — Consolidates 8 scenario-specific writing &amp; de-AI modules (short prose, corpus-grounded paper polishing, anti-defensive academic writing, AIGC rate reduction, logical/spoken self-media, fiction, and pure-black <code>仿宋_GB2312</code> + <code>Times New Roman</code> OOXML Word export) behind a strict manual-only <code>SKILL.md</code> entrypoint (<code>disable-model-invocation: true</code>) to prevent rule collisions and token bloat across Antigravity, Claude Code, and Codex.</p>
       <p><code>Agent Skills</code> · <code>Python</code> · <code>python-docx</code> · <code>OOXML</code> · <code>Antigravity / Claude Code / Codex</code></p>
     </td>
   </tr>
