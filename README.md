@@ -24,7 +24,7 @@
       <ul>
         <li><b>🤖 Industrial &amp; Manufacturing Agents</b><br/>Fault diagnosis, edge-to-cloud inspection systems, and automated engineering workflows.</li>
         <br/>
-        <li><b>🔮 Swarm Intelligence &amp; Agent Orchestration</b><br/>Stateful multi-agent deduction, GraphRAG reasoning, and simulation sandboxes like <a href="https://github.com/velon-thu/Prophet"><b>Prophet (先知)</b></a>.</li>
+        <li><b>🔮 Swarm Intelligence &amp; Agent Orchestration</b><br/>Stateful multi-agent deduction, GraphRAG reasoning, and simulation sandboxes like <a href="https://github.com/velon-thu/Prophet"><b>Prophet</b></a>.</li>
         <br/>
         <li><b>⚡ Full-Stack &amp; Productivity Tooling</b><br/>Modern web studios (<code>Next.js</code>, <code>TypeScript</code>, <code>Prisma</code>) and interactive <code>LaTeX</code> typesetting tools.</li>
       </ul>
@@ -46,7 +46,7 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>🔮 <a href="https://github.com/velon-thu/Prophet">Prophet (先知)</a></h4>
+      <h4>🔮 <a href="https://github.com/velon-thu/Prophet">Prophet</a></h4>
       <p>
         <a href="https://github.com/velon-thu/Prophet/blob/main/README.md"><img src="https://img.shields.io/badge/Docs-English-2563eb?style=flat-square" alt="English Docs" /></a>
         <a href="https://github.com/velon-thu/Prophet/blob/main/README_CN.md"><img src="https://img.shields.io/badge/文档-简体中文-dc2626?style=flat-square" alt="Chinese Docs" /></a>
