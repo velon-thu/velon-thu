@@ -26,7 +26,7 @@
         <br/>
         <li><b>🔮 Swarm Intelligence &amp; Agent Orchestration</b><br/>Stateful multi-agent deduction, GraphRAG reasoning, and simulation sandboxes like <a href="https://github.com/velon-thu/Prophet"><b>Prophet</b></a>.</li>
         <br/>
-        <li><b>⚡ Full-Stack &amp; Productivity Tooling</b><br/>Modern web studios (<code>Next.js</code>, <code>TypeScript</code>, <code>Prisma</code>) and interactive <code>LaTeX</code> typesetting tools.</li>
+        <li><b>⚡ Full-Stack &amp; AI Writing Tooling</b><br/>Modern web studios (<code>Next.js</code>, <code>TypeScript</code>, <code>Prisma</code>), interactive <code>LaTeX</code> typesetting tools, and scenario-routed Agent Skills like <a href="https://github.com/velon-thu/velon_AI_write"><b>velon_AI_write</b></a>.</li>
       </ul>
     </td>
     <td width="50%" valign="middle" align="center">
@@ -63,6 +63,18 @@
       </p>
       <p><b>Online LaTeX Handout Studio &amp; Courseware Manager</b> — Full-stack authoring platform featuring live LaTeX syntax editing, student/teacher edition management, relational courseware indexing, and cloud object storage.</p>
       <p><code>Next.js</code> · <code>TypeScript</code> · <code>Prisma</code> · <code>CodeMirror 6</code> · <code>S3</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h4>✍️ <a href="https://github.com/velon-thu/velon_AI_write">velon_AI_write</a></h4>
+      <p>
+        <a href="https://github.com/velon-thu/velon_AI_write/blob/main/README.md"><img src="https://img.shields.io/badge/文档-简体中文-dc2626?style=flat-square" alt="Chinese Docs" /></a>
+        <img src="https://img.shields.io/badge/Agent%20Skill-Manual%20Router-7c3aed?style=flat-square" alt="Manual Router Skill" />
+        <img src="https://img.shields.io/badge/OOXML-Clean%20Word%20(.docx)-2563eb?style=flat-square" alt="Clean Word" />
+      </p>
+      <p><b>On-Demand Chinese De-AI Writing &amp; Clean Word (.docx) Router Skill</b> — Consolidates 7 scenario-specific writing &amp; de-AI modules (short prose, corpus-grounded paper polishing, anti-defensive academic writing, AIGC rate reduction, logical/spoken self-media, fiction, and pure-black <code>仿宋_GB2312</code> + <code>Times New Roman</code> OOXML Word export) behind a strict manual-only <code>SKILL.md</code> entrypoint (<code>disable-model-invocation: true</code>) to prevent rule collisions and token bloat across Antigravity, Claude Code, and Codex.</p>
+      <p><code>Agent Skills</code> · <code>Python</code> · <code>python-docx</code> · <code>OOXML</code> · <code>Antigravity / Claude Code / Codex</code></p>
     </td>
   </tr>
 </table>
